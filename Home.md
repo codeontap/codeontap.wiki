@@ -8,7 +8,7 @@ TODO: insert onion diagram, showing (Integrator(Tennant(Product(Environment))))
 
 Use the right hand menu to walk yourself through the following steps:
 
- 1. Pre requsites
+ 1. Pre requisites
  2. Establish yourself as an Integrator
  3. Establish the first Tenancy for an Integrator
  4. Establish the first Product for a Tennant
