@@ -6,10 +6,10 @@ The first iteration of this document will be in the form of a "Quick Start", tha
 
 TODO: insert onion diagram, showing (Integrator(Tennant(Product(Environment)))) 
 
-1. Pre-requsites
+1. Pre requsites
 2. Establish yourself as an Integrator
-3. Establish the first Tennancy for an Integrator
+3. Establish the first Tenancy for an Integrator
 4. Establish the first Product for a Tennant
 5. Establish the first deployment Environment for a Product
-6. Iterate (new environments, new products, new tennants, etc)
+6. Iterate (new environments, new products, new tenants, etc)
 
