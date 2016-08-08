@@ -6,9 +6,17 @@ The first iteration of this document will be in the form of a "Quick Start", tha
 
 TODO: insert onion diagram, showing (Integrator(Tennant(Product(Environment)))) 
 
-1. Pre requsites
-2. Establish yourself as an Integrator
-3. Establish the first Tenancy for an Integrator
-4. Establish the first Product for a Tennant
-5. Establish the first deployment Environment for a Product
-6. Iterate (new environments, new products, new tenants, etc)
+Use the right hand menu to walk yourself through the following steps:
+
+ 1. Pre requsites
+ 2. Establish yourself as an Integrator
+ 3. Establish the first Tenancy for an Integrator
+ 4. Establish the first Product for a Tennant
+ 5. Establish the first deployment Environment for a Product
+ 6. Iterate (new environments, new products, new tenants, etc)
+
+The wiki pages will link to other codeontap components (with their own repositories) as required. Primarily, these will be:
+ * gsgen3
+ * gsgen3-jenkins
+ * gsgen3-startup
+ * various docker-xxx repos, for reusable service components you may or may not need in a given tenancy.
